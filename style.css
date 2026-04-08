@@ -1,0 +1,166 @@
+/* ---------------------------------------- */
+/* 1. BODY - Default styles                 */
+/* ---------------------------------------- */
+body {
+  background-color: #f4f4f9;
+  font-family: "Open Sans", sans-serif;
+  color: rgb(30, 30, 30);
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------------------------------------- */
+/* 2. HEADERS                               */
+/* ---------------------------------------- */
+h1, h2, h3 {
+  font-family: "Montserrat", sans-serif;
+  color: #2c3e50;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* ---------------------------------------- */
+/* 3. LINKS                                 */
+/* ---------------------------------------- */
+a {
+  color: #e74c3c;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #c0392b;
+}
+
+/* ---------------------------------------- */
+/* 4. CONTAINER                             */
+/* ---------------------------------------- */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* ---------------------------------------- */
+/* 5. WHITE CARDS                           */
+/* ---------------------------------------- */
+.card-white {
+  background: white;
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  transition: box-shadow 0.3s ease;
+}
+
+.card-white:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------------------------------------- */
+/* 6. UTILITY CLASSES                       */
+/* ---------------------------------------- */
+.text-center {
+  text-align: center;
+}
+
+/* ---------------------------------------- */
+/* 7. PROFILE PICTURE                       */
+/* ---------------------------------------- */
+.img-circle {
+  border-radius: 50%;
+}
+
+#profile-pic {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid #e74c3c;
+  margin-bottom: 15px;
+}
+
+/* ---------------------------------------- */
+/* 8. BUTTON                                */
+/* ---------------------------------------- */
+.btn-primary {
+  display: inline-block;
+  background-color: #e74c3c;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #c0392b;
+  color: white;
+}
+
+/* ---------------------------------------- */
+/* 9. INLINE LIST (social links)            */
+/* ---------------------------------------- */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 20px;
+}
+
+.list-inline > li > a {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.list-inline > li > a > i {
+  font-size: 20px;
+  margin-right: 4px;
+}
+
+/* ---------------------------------------- */
+/* 10. PARAGRAPHS                           */
+/* ---------------------------------------- */
+p {
+  margin-bottom: 10px;
+}
+
+/* ---------------------------------------- */
+/* 11. SECTION ICONS                        */
+/* ---------------------------------------- */
+h2 > i {
+  margin-right: 8px;
+  color: #e74c3c;
+}
+
+/* ---------------------------------------- */
+/* 12. RESPONSIVE                           */
+/* ---------------------------------------- */
+@media (max-width: 760px) {
+  .container {
+    width: 90%;
+    margin: 20px auto;
+  }
+}
